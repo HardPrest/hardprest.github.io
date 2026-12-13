@@ -1,16 +1,11 @@
-﻿// Spider-like cursor trails reaching toward fixed anchor points
-console.log('Website loaded successfully');
-
+﻿﻿// Spider-like cursor trails reaching toward fixed anchor points
 const canvas = document.getElementById('motion-bg');
-const ctx = canvas.getContext('2d');
-const buttons = document.querySelectorAll('.btn');
+const ctx = canvas?.getContext('2d');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-buttons.forEach(button => {
-  button.addEventListener('click', () => {
-    console.log('Button clicked');
-  });
-});
-
+if (!canvas || !ctx) {
+  // No canvas is present on this page.
+} else {
 const mouse = { x: 0, y: 0, active: false };
 const anchors = [];
 const settings = {
@@ -107,4 +102,9 @@ window.addEventListener('mouseout', () => {
 });
 
 resizeCanvas();
-animate();
+if (!reducedMotion) {
+  animate();
+} else {
+  drawBackground(0);
+}
+}
