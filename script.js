@@ -1,4 +1,4 @@
-﻿﻿// Spider-like cursor trails reaching toward fixed anchor points
+// Spider-like cursor trails reaching toward fixed anchor points
 const canvas = document.getElementById('motion-bg');
 const ctx = canvas?.getContext('2d');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
