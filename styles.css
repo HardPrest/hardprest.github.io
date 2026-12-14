@@ -358,7 +358,65 @@ button:focus-visible {
   color: var(--cyan);
 }
 
+.contact-nav-link {
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact-nav-link:hover {
+  color: var(--cyan);
+}
+
+.contact-page {
+  min-height: calc(100vh - 5rem);
+  padding-top: clamp(8rem, 14vw, 11rem);
+}
+
+.contact-page-container {
+  max-width: 860px;
+}
+
+.contact-page h1 {
+  margin: 0;
+  font-size: clamp(2.75rem, 7vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.contact-page-intro {
+  max-width: 42rem;
+  margin: 1.25rem 0 2rem;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+.contact-form-frame {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--surface);
+}
+
+.contact-form-frame iframe {
+  display: block;
+  width: 100%;
+  height: 1100px;
+  border: 0;
+}
+
+.contact-form-note {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .return-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
   text-align: center;
   padding: 0 1.25rem clamp(5rem, 8vw, 7rem);
 }
@@ -379,6 +437,10 @@ button:focus-visible {
 
   .nav-container {
     min-height: 4.75rem;
+  }
+
+  .contact-nav-link {
+    font-size: 0.82rem;
   }
 
   .logo {
@@ -413,6 +475,10 @@ button:focus-visible {
     border-top: 1px solid var(--line);
     padding-left: 0;
     padding-top: 1.5rem;
+  }
+
+  .contact-form-frame iframe {
+    height: 1200px;
   }
 
   .card {
